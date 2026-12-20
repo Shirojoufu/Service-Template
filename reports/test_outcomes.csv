@@ -49,3 +49,8 @@ run_index,timestamp,sha,event,pr_number,test,attempt,outcome,fingerprint
 9,2026-11-18T16:02:38Z,376d43c0f990a31ff9d9d6179ed144d5e02c690b,push,,policy.tests.test_webhook.test_healthz,0,passed,e3d9699434ff465ee050
 9,2026-11-18T16:02:38Z,376d43c0f990a31ff9d9d6179ed144d5e02c690b,push,,tests.test_main.test_healthz,0,passed,cd68ef485a95ea1eca60
 9,2026-11-18T16:02:38Z,376d43c0f990a31ff9d9d6179ed144d5e02c690b,push,,tests.test_main.test_hello,0,passed,cd68ef485a95ea1eca60
+10,2026-12-20T11:59:08Z,2a41e8861ea9a6ecd5702b036b495bc2108a11d2,push,,policy.tests.test_webhook.test_bad_deployment_is_rejected,0,passed,e3d9699434ff465ee050
+10,2026-12-20T11:59:08Z,2a41e8861ea9a6ecd5702b036b495bc2108a11d2,push,,policy.tests.test_webhook.test_good_deployment_is_allowed,0,passed,e3d9699434ff465ee050
+10,2026-12-20T11:59:08Z,2a41e8861ea9a6ecd5702b036b495bc2108a11d2,push,,policy.tests.test_webhook.test_healthz,0,passed,e3d9699434ff465ee050
+10,2026-12-20T11:59:08Z,2a41e8861ea9a6ecd5702b036b495bc2108a11d2,push,,tests.test_main.test_healthz,0,passed,cd68ef485a95ea1eca60
+10,2026-12-20T11:59:08Z,2a41e8861ea9a6ecd5702b036b495bc2108a11d2,push,,tests.test_main.test_hello,0,passed,cd68ef485a95ea1eca60

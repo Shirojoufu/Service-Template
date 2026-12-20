@@ -9,3 +9,4 @@ index,sha,timestamp,event,ref,pr_number,merged_pr,run_id,run_attempt,environment
 7,3bcd06b8e7bd1bbf1520c7c427ea384abad6abe4,2026-11-18T15:38:55Z,pull_request,refs/pull/23/merge,23,,44337970901,1,,False,5,5,0,0,0,0,100.0,92.75,
 8,210d2300df9f56abcfde3543caf6529c30c3f821,2026-11-18T15:55:56Z,pull_request,refs/pull/23/merge,23,,44341177615,1,,False,5,5,0,0,0,0,100.0,92.75,
 9,376d43c0f990a31ff9d9d6179ed144d5e02c690b,2026-11-18T16:02:38Z,push,refs/heads/main,,23,44342472236,1,,True,5,5,0,0,0,0,100.0,92.75,
+10,2a41e8861ea9a6ecd5702b036b495bc2108a11d2,2026-12-20T11:59:08Z,push,refs/heads/main,,25,50622101746,1,,True,5,5,0,0,0,0,100.0,92.75,
